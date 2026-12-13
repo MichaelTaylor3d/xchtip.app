@@ -185,7 +185,7 @@
   // Default WalletConnect (Reown) projectId — xchtip.app's own, so a drop-in embed works with NO
   // data-wc-project-id. The placeholder is substituted in the DEPLOYED asset by
   // scripts/inject-embed-config.mjs at build time; NEVER the real id in committed source.
-  var DEFAULT_WC_PROJECT_ID = "__XCHTIP_WC_PROJECT_ID__";
+  var DEFAULT_WC_PROJECT_ID = "9a1b9a71f4aa53dc7dfde50324b7490b";
   function defaultProjectId() {
     return DEFAULT_WC_PROJECT_ID && DEFAULT_WC_PROJECT_ID.indexOf("__") !== 0 ? DEFAULT_WC_PROJECT_ID : "";
   }
